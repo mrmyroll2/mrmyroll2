@@ -1,5 +1,4 @@
-## Hi there 👋
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=mrmyroll2&theme=0)](https://git-wrapped.com/profiles/mrmyroll2)
 <!--
 **mrmyroll2/mrmyroll2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
